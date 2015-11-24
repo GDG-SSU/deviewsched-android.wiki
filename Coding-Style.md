@@ -22,6 +22,7 @@ reference : https://source.android.com/source/code-style.html
 - 변수명은 언제나 각 소스코드의 최상단에 작성합니다.
 
 ex 변수명의 예시
+
 '''
 public class MyClass {
     public static final int SOME_CONSTANT = 42;
@@ -59,6 +60,7 @@ public class MyClass {
 ### 들여쓰기
 들여쓰기는 일반적으로 4칸을 사용합니다. 순수한 Tab 들여쓰기는 사용하지 않으며, Android Studio에서 제공하는 Tab을 누르면 space4칸을 할당하는 기능을 활용하여 간편히 들여쓰기를 수행하세요. (기본으로 되어있습니다)  
 단, 들여쓰기를 8칸 할당해야하는 경우가 있습니다. 이 경우는 이어져야하는 코드를 어쩔수없이 길이를 조정하기위해 한 줄을 내리는 경우가 생길 수 있는데, 이 경우에 한 줄을 내린 코드는 8칸짜리 들여쓰기를 시행합니다. 다음은 그 좋은 예입니다.
+
 '''
 Instrument i =
     someLongExpression(that, wouldNotFit, on, one, line);
@@ -67,6 +69,7 @@ Instrument i =
 ### 조건문
 #### 표준 Brace Style 사용하기
 아래와같은 형태가 표준 Brace Style입니다. 여러분들이 일반적으로 사용하는 조건문의 형태와 크게 다르지 않습니다.
+
 '''
 class MyClass {
     int func() {
@@ -84,17 +87,21 @@ class MyClass {
 단 '''if''' 조건문의 하단에 단 한줄만의 코드가 존재하는 경우는 다음과 같이 두 가지 형태로 컨벤션이 존재합니다.
 
 올바른 예 Ex1)
+
 '''
 if (condition) {
     body(); 
 }
 '''
+
 올바른 예 Ex2)
+
 '''
 if (condition) body();
 '''
 
 잘못된 예
+
 '''
 if (condition)
     body();  // bad!
@@ -119,6 +126,7 @@ Import를 작성하는 코드에도 순서가 있습니다!
 - 많은 IDE들이 이러한 스타일을 따라왔습니다.
 
 #### 다중 Import 컨벤션
+
 '''Bar'''라는 클래스를 Import하기위해 우리는 다음 두가지 형태와 같은 방법을 따를 수 있습니다.
 
 ''' import foo.*;'''  / ''' import foo.Bar; '''
