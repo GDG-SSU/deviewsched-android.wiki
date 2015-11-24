@@ -1,5 +1,5 @@
 ## Java
-기본적으로 Android Opensource Project에서 권장하는 Java Language Rules를 따릅니다.
+기본적으로 Android Opensource Project에서 권장하는 Java Language Rules를 따릅니다.  
 reference : https://source.android.com/source/code-style.html
 
 ### 변수명
