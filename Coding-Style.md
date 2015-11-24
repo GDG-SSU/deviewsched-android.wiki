@@ -1,6 +1,11 @@
-# Java
 기본적으로 Android Opensource Project에서 권장하는 Java Language Rules를 따릅니다.  
+본 문서는 아래 레퍼런스 문서를 필요한만큼 번역한 내용 입니다.  
 reference : https://source.android.com/source/code-style.html
+
+본 문서를 모두 참고하였으면 아래의 두 Android coding Guideline관련 문서를 읽어주세요.  
+(권유가 아닌 필수입니다!)
+[Android Best Practices](https://github.com/Acegugu/android-best-practices-kor)
+[android-guidelines](https://github.com/Acegugu/android-guidelines/blob/master/project_and_code_guidelines.md)
 
 ### 네이밍 (변수/메소드)
 
