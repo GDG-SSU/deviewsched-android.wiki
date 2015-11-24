@@ -12,6 +12,5 @@ reference : https://source.android.com/source/code-style.html
 | class Html    | class HTML     |
 | String url    | String URL     |
 | long id       | long ID        |
-[Table caption, works as a reference][section-mmd-tables-table1]
 
 ## XML
