@@ -4,8 +4,8 @@ reference : https://source.android.com/source/code-style.html
 
 본 문서를 모두 참고하였으면 아래의 두 Android coding Guideline관련 문서를 읽어주세요.  
 (권유가 아닌 필수입니다!)  
-[Android Best Practices](https://github.com/Acegugu/android-best-practices-kor)  
-[android-guidelines](https://github.com/Acegugu/android-guidelines/blob/master/project_and_code_guidelines.md)
+[Android Best Practices(한글)](https://github.com/Acegugu/android-best-practices-kor)  
+[android-guidelines(영문)](https://github.com/Acegugu/android-guidelines/blob/master/project_and_code_guidelines.md)
 
 ### 네이밍 (변수/메소드)
 
