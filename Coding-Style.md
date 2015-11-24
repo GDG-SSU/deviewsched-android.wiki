@@ -63,7 +63,7 @@ public class MyClass {
 
 ```
 Instrument i =
-    someLongExpression(that, wouldNotFit, on, one, line);
+        someLongExpression(that, wouldNotFit, on, one, line);
 ```
 
 ### 조건문
