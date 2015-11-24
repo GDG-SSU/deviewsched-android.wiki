@@ -1,0 +1,1 @@
+###### 본 문서는 Deviewsched에서 데이터로써 활용하는 Json Response Data의 종류와 그 Data의 구조에대해 설명한 문서입니다.
