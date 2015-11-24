@@ -1,1 +1,1 @@
-###### 본 문서는 Deviewsched 클라이언트에서 서버측에 요청할 API Endpoint의 종류와 각각에 대해 설명한 문서입니다.
+###### 본 문서는 Deviewsched 클라이언트에서 서버측에 요청할 API Endpoint의 종류와 설명이 담긴 문서입니다.
