@@ -1,4 +1,4 @@
-## Java
+# Java
 기본적으로 Android Opensource Project에서 권장하는 Java Language Rules를 따릅니다.  
 reference : https://source.android.com/source/code-style.html
 
@@ -14,7 +14,7 @@ reference : https://source.android.com/source/code-style.html
 | String url    | String URL     |
 | long id       | long ID        |
 
-#### 변수명
+##### 변수명
 - public이 아니며, static이 아닌 필드변수의 이름은 m으로 시작합니다.
 - Static 필드변수의 이름은 s로 시작합니다.
 - 그 외의 다른 필드변수의 이름은 소문자로 시작합니다.
@@ -34,7 +34,7 @@ public class MyClass {
 }
 ```
 
-#### 테스트 메소드 네이밍
+##### 테스트 메소드 네이밍
 테스트코드에서 중요한 부분을 이루는 메소드는 ```test```로 메소드의 이름을 시작하며, 그 이후에는 테스트할 메소드의 이름을 적습니다. 메소드의 이름뒤에는 언더바( _ )를 작성하여 언더바 뒤에는 해당 테스트 메소드가 어떤 상황에 대하여 테스트를 진행하는지에대한 서술을 합니다.
 
 예를 들어 ```userLogin```이라는 메소드에서 유저가 자동로그인을 실행하는 경우에 대해서 테스트하는 메소드를 작성한다면 그 메소드명은 다음과 같을 것 입니다. ```testUserLogin_autologin```
@@ -47,14 +47,14 @@ public class MyClass {
 
 ### 주석
 
-#### 자바문서 표준 주석 사용하기
+##### 자바문서 표준 주석 사용하기
 코드의 가장 상단에는 해당 코드에대한 저작권을 명시합니다. 그리고 그 밑으로 Import에 대한 코드가 이어지며, Import 아래로 존재하는 코드들부터는 주석을 달아야하는 코드의 상단 빈칸에 관련한 설명 주석을 적습니다. 예를들어 클래스나 인터페이스에 대한 간단한 안내를 담은 주석코드는 ```class MyClass extends A```의 위에 적으며, 각 메소드에대한 설명을 담은 주석은 ```public void userLogin()```의 상단에 해당 메소드의 역할과 메소드에 들어가는 인자에 대한 설명을 적으면 됩니다.
 
-#### Todo 주석 활용하기
+##### Todo 주석 활용하기
 아마 개발을 진행하면서 해당 코드영역에서 차후에 해야할 일에대한 Todo를 작성하려 하는 경우가 있을 것입니다.
 그러한 경우에는 ```//Todo : We must write login logiccode!``` 와 같이 주석에 ```Todo```라는 키워드를 작성하는것을 시작으로 주석을 작성하면 됩니다. Todo로 시작하는 주석문에대해서는 형광색으로 Highlight 될 것입니다.
 
-#### Fixme 주석 활용하기
+##### Fixme 주석 활용하기
 위의 ```Todo```의 경우와 똑같이 Fixme는 코드를 작성하면서 차후에 리팩토링을 진행해야하는 부분이거나, 문제가 발생할 소지가 있는 코드의 경우에 수정을 해야하는 부분에대해서 안내를 하기위한 주석 키워드 입니다. 사용법은 Todo와 같습니다.
 
 ### 들여쓰기
@@ -67,7 +67,7 @@ Instrument i =
 ```
 
 ### 조건문
-#### 표준 Brace Style 사용하기
+##### 표준 Brace Style 사용하기
 아래와같은 형태가 표준 Brace Style입니다. 여러분들이 일반적으로 사용하는 조건문의 형태와 크게 다르지 않습니다.
 
 ```
@@ -108,7 +108,7 @@ if (condition)
 ```
 
 ### Import
-#### Import 작성 순서
+##### Import 작성 순서
 Import를 작성하는 코드에도 순서가 있습니다!
 기본적으로 다음과같은 순서를 따라주세요
 - Android관련 패키지 Import (Acitivty, Fragment, View 등)
@@ -125,7 +125,7 @@ Import를 작성하는 코드에도 순서가 있습니다!
 - 이미 많은 사람들이 이러한 스타일에 익숙해져있습니다.
 - 많은 IDE들이 이러한 스타일을 따라왔습니다.
 
-#### 다중 Import 컨벤션
+##### 다중 Import 컨벤션
 
 ```Bar```라는 클래스를 Import하기위해 우리는 다음 두가지 형태와 같은 방법을 따를 수 있습니다.
 
