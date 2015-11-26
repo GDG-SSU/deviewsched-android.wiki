@@ -1,4 +1,3 @@
-#Branch Strategy
 브랜치 관리 전략에 대해서 서술하도록 합니다.
 
 ##Master branch
